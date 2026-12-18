@@ -1,0 +1,32 @@
+Area: ha_area00
+	0x441899228E6BE647 (Lv. 5-5):
+		Spawner @ 0x621530D766EE61F6_F07A5A0877D7C56F (LessThanEqual("WPHA_STORY", "9999")) @ (540.37, 60.66667, 626.6) (1-1), ha_area00 = at the practice field
+		Any Time/None:
+			- 100.00%	Cyndaquil   	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_HONOO")	Behavior1="first_poke_pm0155"	Behavior2="first_poke_pm0155"
+		Any Time/Sunny:
+			- 100.00%	Cyndaquil   	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_HONOO")	Behavior1="first_poke_pm0155"	Behavior2="first_poke_pm0155"
+		Any Time/Cloudy:
+			- 100.00%	Cyndaquil   	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_HONOO")	Behavior1="first_poke_pm0155"	Behavior2="first_poke_pm0155"
+		Any Time/Rain:
+			 - None
+		Any Time/Snow:
+			 - None
+		Any Time/Drought:
+			- 100.00%	Cyndaquil   	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_HONOO")	Behavior1="first_poke_pm0155"	Behavior2="first_poke_pm0155"
+		Any Time/Fog:
+			 - None
+		Any Time/Rainstorm:
+			 - None
+		Any Time/Snowstorm:
+			 - None
+
+	0x44189A228E6BE7FA (Lv. 5-5):
+		Spawner @ 0x62152FD766EE6043_42F59886F296E502 (LessThanEqual("WPHA_STORY", "9999")) @ (547.94, 60.94618, 604.61) (1-1), ha_area00 = at the practice field
+		Any Time/All Weather:
+			- 100.00%	Oshawott    	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_MIZU")	Behavior1="first_poke_pm0501"	Behavior2="first_poke_pm0501"
+
+	0x44189B228E6BE9AD (Lv. 5-5):
+		Spawner @ 0x62152ED766EE5E90_764E833102E639AD (LessThanEqual("WPHA_STORY", "9999")) @ (569.72, 62.72791, 622.29) (1-1), ha_area00 = at the practice field
+		Any Time/All Weather:
+			- 100.00%	Rowlet      	ShinyLock=Never	Ability=Only1	GVS=0/0/0/0/0/0	IVS=0/0/0/0/0/0	Oybn={0,0,1,1}	ConditionType=0x3DDD5FEB4A68A149	Condition=Equal("FEVE_CHAP0_S3_SPAWN_KUSA")	Behavior1="first_poke_pm0722"	Behavior2="first_poke_pm0722"
+
